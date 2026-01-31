@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "dcd48X5faBE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ADMIN\\OneDrive\\Pictures\\Năm 3 UIT\\Thiết kế hệ thống TMĐT\\Lab\\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\\JomashipOrderPlacingAutomation\\JomashipOrderPlacingAutomation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ADMIN\\.nuget\\packages\\selenium.support\\4.38.0\\selenium.support.4.38.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\selenium.webdriver\\4.38.0\\selenium.webdriver.4.38.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.16200\\selenium.webdriver.chromedriver.142.0.7444.16200.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.21\\microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.21\\microsoft.netcore.app.host.win-x64.8.0.21.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.21\\microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.21\\microsoft.windowsdesktop.app.ref.8.0.21.nupkg.sha512"
+  ],
+  "logs": []
+}

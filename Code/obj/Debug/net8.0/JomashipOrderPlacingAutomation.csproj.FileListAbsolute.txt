@@ -1,0 +1,61 @@
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\linux\selenium-manager
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\macos\selenium-manager
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\windows\selenium-manager.exe
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.exe
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.deps.json
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.runtimeconfig.json
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\WebDriver.dll
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.AssemblyReference.cache
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfoInputs.cache
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfo.cs
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.CoreCompileInputs.cache
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\Jomaship.AD0D78CD.Up2Date
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\refint\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.genruntimeconfig.cache
+C:\Users\Tin Trinh\source\repos\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\ref\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\linux\selenium-manager
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\macos\selenium-manager
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\selenium-manager\windows\selenium-manager.exe
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.exe
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.deps.json
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.runtimeconfig.json
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\bin\Debug\net8.0\WebDriver.dll
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.AssemblyReference.cache
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfoInputs.cache
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfo.cs
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.CoreCompileInputs.cache
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\Jomaship.AD0D78CD.Up2Date
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\refint\JomashipOrderPlacingAutomation.dll
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.genruntimeconfig.cache
+C:\Users\Tin Trinh\Desktop\JomashipOrderPlacingAutomation\JomashipOrderPlacingAutomation\obj\Debug\net8.0\ref\JomashipOrderPlacingAutomation.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.exe
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.deps.json
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.runtimeconfig.json
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\WebDriver.Support.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\WebDriver.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\runtimes\linux\native\selenium-manager
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\runtimes\osx\native\selenium-manager
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\bin\Debug\net8.0\runtimes\win\native\selenium-manager.exe
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.AssemblyReference.cache
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfoInputs.cache
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.AssemblyInfo.cs
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\Jomaship.AD0D78CD.Up2Date
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\refint\JomashipOrderPlacingAutomation.dll
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.pdb
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\JomashipOrderPlacingAutomation.genruntimeconfig.cache
+C:\Users\ADMIN\OneDrive\Pictures\Năm 3 UIT\Thiết kế hệ thống TMĐT\Lab\JomashipOrderPlacingAutomation-20251113T162043Z-1-001\JomashipOrderPlacingAutomation\obj\Debug\net8.0\ref\JomashipOrderPlacingAutomation.dll
